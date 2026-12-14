@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Tool gate",
+    "description": "Loads tools on demand: keeps the standard-mode tool set always visible and reveals MCP and extra plugin tools only when needed, shrinking per-session context. Open Tool gate in the left sidebar to configure always-on tools, tool packs, and per-workspace keyword rules, and to review the decision log and usage statistics."
+  }
+}

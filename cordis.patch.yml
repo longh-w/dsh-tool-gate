@@ -1,0 +1,7 @@
+# Tool gate: keep the standard-mode tool set always visible and load
+# MCP / extra plugin tools on demand, to shrink per-session context.
+# coreTools / groups / keywords can be overridden here or added later.
+- insert:
+    - id: tool-gate
+      name: '@local/dsh-tool-gate'
+      config: {}
