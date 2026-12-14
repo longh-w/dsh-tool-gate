@@ -7,8 +7,15 @@ DeepSeek Harness（DSH）插件：把「标准模式」工具集设为常驻可�
 
 | 文件 | 作用 |
 | --- | --- |
-| `index.js` | 宿主侧插件：门控 `coreTools`、维护 pack / 关键词规则、暴露 `list_tool_groups` 与 `enable_tools` |
-| `client.js` | Web 端 UI（设置页里的工具门控面板） |
+| `index.js` | 入口：只做转发，导出 `apply` / `inject` / `Config` / `ToolGateService` |
+| `lib/constants.js` | 数据目录与文件路径、默认常驻集 `DEFAULT_CORE`、各项上限 |
+| `lib/text.js` | 关键词拆分、消息正文提取、去代码/链接（纯函数） |
+| `lib/rules.js` | `rules.json` 的原子读写、项目路径匹配、工具包增删改查 |
+| `lib/telemetry.js` | 活动环形缓冲、`debug.log`、`stats.jsonl` |
+| `lib/gate.js` | 隐藏集状态机：`restrict`、按需放行、关键词扫描 |
+| `lib/loader-tools.js` | 注册 `enable_tools` 与 `list_tool_groups` |
+| `lib/service.js` | `ToolGateService`：Config、Remote API、把以上模块组装起来 |
+| `client.js` | Web 端 UI（左侧栏「工具门控」面板），DSH 按包加载的单文件 bundle |
 | `cordis.patch.yml` | 以 bundle 形式注入插件 |
 | `locale/*.json` | 中英文文案 |
 | `icon.svg` | 插件图标 |
