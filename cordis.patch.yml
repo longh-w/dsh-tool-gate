@@ -3,5 +3,5 @@
 # coreTools / groups / keywords can be overridden here or added later.
 - insert:
     - id: tool-gate
-      name: '@local/dsh-tool-gate'
+      name: '@longh-w/dsh-tool-gate'
       config: {}

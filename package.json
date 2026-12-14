@@ -1,8 +1,39 @@
 {
-  "name": "@local/dsh-tool-gate",
+  "name": "@longh-w/dsh-tool-gate",
   "version": "1.0.0",
-  "private": true,
+  "description": "On-demand tool loading for DeepSeek Harness: keeps the standard tool set always visible and reveals MCP and extra plugin tools only when the model needs them.",
+  "license": "MIT",
+  "author": "longhang",
   "type": "module",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "cordis",
+    "tools",
+    "context",
+    "mcp"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/longh-w/dsh-tool-gate.git"
+  },
+  "homepage": "https://github.com/longh-w/dsh-tool-gate#readme",
+  "bugs": {
+    "url": "https://github.com/longh-w/dsh-tool-gate/issues"
+  },
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.2.2-rc.5 <0.3.0-0"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-typert-protocol": ">=0.2.2-rc.5 <0.3.0-0",
+    "@deepseek-ai/schemastery": ">=3.18.0 <4.0.0-0"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-typert-protocol": { "optional": true },
+    "@deepseek-ai/schemastery": { "optional": true }
+  },
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
@@ -16,7 +47,8 @@
     "client.js",
     "cordis.patch.yml",
     "locale",
-    "icon.svg"
+    "icon.svg",
+    "LICENSE"
   ],
   "dsh": {
     "bundle": { "patch": "./cordis.patch.yml" },

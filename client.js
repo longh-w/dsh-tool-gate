@@ -1,5 +1,5 @@
 window.__ModuleLoader__.load({
-  id: '@local/dsh-tool-gate',
+  id: '@longh-w/dsh-tool-gate',
   factory(require) {
     const React = require('react')
     const { useState, useEffect, useMemo, useCallback, useRef } = React

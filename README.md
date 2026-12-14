@@ -30,17 +30,35 @@ DeepSeek Harness（DSH）插件：把「标准模式」工具集设为常驻可�
 pack 与关键词规则由 UI 维护，持久化在 `~/.dsh/dsh-tool-gate/rules.json`；
 会话裁剪统计写入 `~/.dsh/dsh-tool-gate/stats.jsonl`。
 
-## 本地加载
+## 安装
+
+### 从 GitHub 安装（推荐）
+
+在 Plugins 页面选择从 git 地址安装，或让 agent 执行 `plugin_manager` 的
+`install_bundle`，target 传：
+
+```text
+github:longh-w/dsh-tool-gate
+```
+
+### 从本地目录安装（开发）
 
 以 link 方式挂进 DSH profile（`~/.dsh/profiles/web/package.json`）：
 
 ```json
 "dependencies": {
-  "@local/dsh-tool-gate": "link:/home/longhang/my-pro/dsh-tool-gate"
+  "@longh-w/dsh-tool-gate": "link:/path/to/dsh-tool-gate"
 }
 ```
 
-并在 `dsh.profile.bundles` 中列出 `@local/dsh-tool-gate`。
+并在 `dsh.profile.bundles` 中列出 `@longh-w/dsh-tool-gate`。
 
-依赖 `@deepseek-ai/schemastery` 与 `@deepseek-ai/dsh-typert-protocol`，二者由本目录
-`node_modules/@deepseek-ai/` 下的软链指向 DSH 安装目录解析（`node_modules/` 不入库）。
+### 依赖解析
+
+运行时依赖 `@deepseek-ai/schemastery` 与 `@deepseek-ai/dsh-typert-protocol`，
+由 DSH 从自身安装目录解析，不需要单独安装。仅在本机以 link 方式开发且解析失败时，
+才需要在本目录 `node_modules/@deepseek-ai/` 下建同名软链（`node_modules/` 不入库）。
+
+## 许可
+
+MIT，见 [LICENSE](LICENSE)。
