@@ -1,6 +1,6 @@
 {
   "name": "@longh-w/dsh-tool-gate",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "On-demand tool loading for DeepSeek Harness: keeps the standard tool set always visible and reveals MCP and extra plugin tools only when the model needs them.",
   "license": "MIT",
   "author": "longhang",
@@ -24,10 +24,10 @@
   },
   "engines": {
     "node": ">=22",
-    "dsh": ">=0.2.2-rc.5 <0.3.0-0"
+    "dsh": "^0.3.0-rc.2"
   },
   "peerDependencies": {
-    "@deepseek-ai/dsh-typert-protocol": ">=0.2.2-rc.5 <0.3.0-0",
+    "@deepseek-ai/dsh-typert-protocol": ">=0.3.0-rc.2 <0.4.0-0",
     "@deepseek-ai/schemastery": ">=3.18.0 <4.0.0-0"
   },
   "peerDependenciesMeta": {
